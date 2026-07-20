@@ -1,4 +1,7 @@
-CREATE  DATABASE    etudiant;
+CREATE  DATABASE etudiant;
+
+use etudiant;
+
 CREATE TABLE membre (
     id_membre INT,
     nom VARCHAR(50),
